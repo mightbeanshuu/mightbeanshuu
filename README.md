@@ -1,6 +1,6 @@
 # Anshu Aman
 
-BIT Mesra CSE '27 · Full-Stack Engineer · Co-Founder [@ Soil Suitability App](#experience) · Tech Lead [@ GDG on Campus BIT Mesra](#experience)
+Software Engineer [@ Scapia](#experience) · Open source @ [Vitess](https://github.com/vitessio/vitess), [Debezium](https://github.com/debezium/debezium-connector-vitess), [Presto](https://github.com/prestodb/presto) · BIT Mesra CSE '27
 
 [![mightbeanshuu](https://img.shields.io/badge/@mightbeanshuu-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mightbeanshuu)
 [![Email](https://img.shields.io/badge/amananshu2004@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:amananshu2004@gmail.com)
@@ -26,20 +26,32 @@ BIT Mesra CSE '27 · Full-Stack Engineer · Co-Founder [@ Soil Suitability App](
 
 ### Experience
 
-1. **Co-Founder & Full-Stack Developer — Soil Suitability App** *(2024 – Present)*: Co-founded an agri-tech project building a soil-suitability web app that delivers data-driven crop recommendations to farmers from soil parameters (N, P, K, pH). Architected the React + Node/Express stack and integrated ML-based suitability scoring.
+1. **Software Engineer — [Scapia](https://scapia.cards), Bengaluru** *(Nov 2026 – Present)*: Building backend services in Java and Spring Boot for the travel team.
 
-2. **Tech Lead — Google Developer Groups on Campus, BIT Mesra** *(2023 – Present)*: Lead the technical wing of the campus GDG chapter — organising workshops, hackathons, and coding events reaching 200+ student developers.
+2. **Open Source Contributor — [Debezium Vitess connector](https://github.com/debezium/debezium-connector-vitess)** *(Dec 2026 – Present)*: Debezium streams database changes into Kafka; I work on its Vitess connector. 5 PRs: 1 merged ([#306](https://github.com/debezium/debezium-connector-vitess/pull/306)), 4 in review.
+
+3. **Open Source Contributor — [Presto](https://github.com/prestodb/presto)** *(Dec 2026 – Present)*: Fix for `LEFT JOIN UNNEST` ([#28851](https://github.com/prestodb/presto/pull/28851), closes #8200), in review.
+
+4. **Open Source Contributor — [Vitess](https://github.com/vitessio/vitess) (CNCF)** *(Jun 2026 – Jul 2026)*: 17 PRs, 9 merged, shipped in v25.0.0. Fixed queries that returned wrong answers with no error, and data loss and crashes in the replication path. Reproduced every bug as a failing test first.
+
+5. **Open Source Contributor — [Meshery](https://github.com/meshery/meshery) (CNCF)** *(Jul 2026)*: Fixed server and CLI crashes in the Go backend (nil pointer panics, unchecked type assertions).
+
+6. **Co-Founder & Full-Stack Developer — Soil Suitability App** *(2024 – Present)*: Co-founded an agri-tech project building a soil-suitability web app that delivers data-driven crop recommendations to farmers from soil parameters (N, P, K, pH). Architected the React + Node/Express stack and integrated ML-based suitability scoring.
+
+7. **Tech Lead — Google Developer Groups on Campus, BIT Mesra** *(2023 – Present)*: Lead the technical wing of the campus GDG chapter — organising workshops, hackathons, and coding events reaching 200+ student developers.
 
 ### Achievements
 
-1. **JEE Mains 2023** — AIR 17,443 out of 1.5M+ candidates.
-2. **NTSE Scholar** and zonal ranker in the Mathematics Olympiad.
-3. **Codeforces Pupil** (rating 1340) · best contest rank 1,529 / 40k+.
-4. **250+ problems** solved on LeetCode and 400+ DSA problems overall.
+1. **ICPC 2026 Online Challenge 1** (powered by Huawei) — rank 442 of 4,428, top 10%.
+2. **AI Arena 3.0** by Mercer | Mettl — Top 50 Teams.
+3. **JEE Mains 2023** — AIR 17,443 out of 1.5M+ candidates.
+4. **NTSE Scholar** and zonal ranker in the Mathematics Olympiad.
+5. **Codeforces Specialist** (rating 1420) · best contest rank 1,529 / 40k+.
+6. **250+ problems** solved on LeetCode and 400+ DSA problems overall.
 
 ### Education
 
-- **B.I.T Mesra** — B.Tech, Computer Science & Engineering *(2023 – 2027)* · CGPA 7.67
+- **B.I.T Mesra** — B.Tech, Computer Science & Engineering *(2023 – 2027)*
 - **Chinmaya Vidyalaya, Bokaro Steel City** (CBSE) — Class XII: 93.0% · Class X: 94.4%
 
 ## Activity
